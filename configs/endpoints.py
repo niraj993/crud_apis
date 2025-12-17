@@ -1,0 +1,5 @@
+HOME_ENDPOINT = "/"
+HELTH_CHECK_ENDPOINT = "/health"
+LOGIN_ENDPOINT = "/login"
+REGISTER_ENDPOINT = "/register"
+USERS_ENDPOINT = "/users"
